@@ -8,7 +8,7 @@ Personal archive of code solutions and competitive programming problem sets auto
 - **Languages:** C++ (264), Python (0)
 - **Categories / Groups (12):** Tuyển QG 2026 (108), Codeforces (65), CodeDream (30), VJudge (17), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), ICPC (6), HNOJ (1), USACO (1), ClueOJ (1)
 - **Solutions Backed Up In Repository:** 156 / 264 (108 excluded)
-- **Last Synced:** 11/30/2026 12:00:33 AM
+- **Last Synced:** 11/30/2026 12:29:41 AM
 
 ## 📁 Category Folders
 
