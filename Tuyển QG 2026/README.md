@@ -11,4 +11,4 @@
 > *Currently, there are **116 problem(s)** stored in this category in CIDE, but the source codes are hidden and excluded from this repository.*
 
 ---
-*Thời gian đồng bộ / Synced at: 12/1/2026 10:33:06 PM*
+*Thời gian đồng bộ / Synced at: 12/1/2026 11:37:52 PM*
