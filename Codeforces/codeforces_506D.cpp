@@ -8,11 +8,14 @@ struct E {
 };
 
 int n, m, q, BSIZE = 320, ans[MAXX];
-int par[MAXX], sz[MAXX];
+int par[MAXX], sz[MAXX], dupp[MAXX];
 int rev[MBSIZE][MAXX];
 E edges[MAXX];
 pair<int, int> queries[MAXX];
-vector<int> hev;
+vector<int> hev, children[MAXX];
+vector<pair<int, int>> all;
+set<pair<int, int>> has;
+map<pair<int, int>, int> okk;
 
 int find_set(int u) {
     if(u == par[u])
@@ -37,42 +40,54 @@ bool cmp(E x, E y) {
 
 void solve() {
     sort(edges + 1, edges + m + 1, cmp);
-    // for(int i = 1; i <= m; i++)
-        // cout << "c: " << edges[i].u << " " << edges[i].v << " " << edges[i].c << "\n";
     int l = 1;
+    for(int i = 1; i <= n; i++)
+        par[i] = i, sz[i] = 1;
     while(l <= m) {
         int r = l;
         while(r <= m && edges[r].c == edges[l].c)
             r++;
         r--;
+        int c = edges[l].c;
+        vector<int> vec;
         for(int j = l; j <= r; j++) {
             auto [u, v, _] = edges[j];
-            if(!par[u]) par[u] = u, sz[u] = 1;
-            if(!par[v]) par[v] = v, sz[v] = 1;
             join(u, v);
+            vec.push_back(u);
+            vec.push_back(v);
         }
+        sort(vec.begin(), vec.end());
+        vec.erase(unique(vec.begin(), vec.end()), vec.end());
         if(r - l + 1 <= BSIZE) {
-            for(int i = 1; i <= q; i++)
-                if(par[queries[i].first] != 0 && par[queries[i].second] != 0 && find_set(queries[i].first) == find_set(queries[i].second))
-                    ans[i]++;
-        } else {
-            for(int j = l; j <= r; j++) {
-                auto [u, v, c] = edges[j];
-                rev[c][u] = find_set(u);
-                rev[c][v] = find_set(v);
+            for(auto u : vec)
+                children[find_set(u)].push_back(u);
+            for(auto u : vec) {
+                if(u != par[u])
+                    continue;
+                for(int i = 1; i < children[u].size(); i++)
+                    for(int j = 0; j < i; j++) {
+                        pair<int, int> tar = {min(children[u][i], children[u][j]), max(children[u][i], children[u][j])};
+                        if(okk.find(tar) == okk.end())
+                            continue;
+                        ans[okk[tar]]++;
+                    }
+                children[u].clear();
             }
-            hev.push_back(edges[l].c);
+        } else {
+            for(auto u : vec)
+                rev[c][u] = find_set(u);
+            hev.push_back(c);
         }
         // reset
-        for(int j = l; j <= r; j++) {
-            auto [u, v, _] = edges[j];
-            par[u] = 0;
-            par[v] = 0;
-            sz[u] = sz[v] = 1;
-        }
+        for(auto u : vec)
+            par[u] = u, sz[u] = 1;
         l = r + 1;
     }
     for(int i = 1; i <= q; i++) {
+        if(dupp[i]) {
+            cout << ans[dupp[i]] << "\n";
+            continue;
+        }
         auto [u, v] = queries[i];
         for(auto xx : hev)
             if(rev[xx][u] != 0 && rev[xx][u] == rev[xx][v])
@@ -86,8 +101,15 @@ void read() {
     for(int i = 1; i <= m; i++)
         cin >> edges[i].u >> edges[i].v >> edges[i].c;
     cin >> q;
-    for(int i = 1; i <= q; i++)
+    for(int i = 1; i <= q; i++) {
         cin >> queries[i].first >> queries[i].second;
+        if(queries[i].first > queries[i].second) swap(queries[i].first, queries[i].second);
+        pair<int, int> v = {queries[i].first, queries[i].second};
+        if(okk.find(v) != okk.end())
+            dupp[i] = okk[v];
+        else
+            okk[v] = i;
+    }
 }
 
 signed main() {
