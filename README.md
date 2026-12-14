@@ -4,11 +4,11 @@ Personal archive of code solutions and competitive programming problem sets auto
 
 ## 📊 Overview
 
-- **Total Solutions:** 313
-- **Languages:** C++ (313), Python (0)
-- **Categories / Groups (12):** Tuyển QG 2026 (142), Codeforces (68), CodeDream (30), VJudge (24), ICPC (11), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), HNOJ (1), USACO (1), ClueOJ (1)
-- **Solutions Backed Up In Repository:** 171 / 313 (142 excluded)
-- **Last Synced:** 12/14/2026 8:27:06 PM
+- **Total Solutions:** 314
+- **Languages:** C++ (314), Python (0)
+- **Categories / Groups (12):** Tuyển QG 2026 (142), Codeforces (68), CodeDream (30), VJudge (25), ICPC (11), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), HNOJ (1), USACO (1), ClueOJ (1)
+- **Solutions Backed Up In Repository:** 172 / 314 (142 excluded)
+- **Last Synced:** 12/15/2026 12:55:38 AM
 
 ## 📁 Category Folders
 
@@ -17,7 +17,7 @@ Personal archive of code solutions and competitive programming problem sets auto
 | [📁 `Tuyển QG 2026/`](./Tuy%E1%BB%83n%20QG%202026) | 🔒 *Thư mục bị ẩn (Hidden)* | Đang có **142 bài** (không đồng bộ mã nguồn) |
 | [📁 `Codeforces/`](./Codeforces) | ✅ *Đã đồng bộ (Synced)* | **68 bài** |
 | [📁 `CodeDream/`](./CodeDream) | ✅ *Đã đồng bộ (Synced)* | **30 bài** |
-| [📁 `VJudge/`](./VJudge) | ✅ *Đã đồng bộ (Synced)* | **24 bài** |
+| [📁 `VJudge/`](./VJudge) | ✅ *Đã đồng bộ (Synced)* | **25 bài** |
 | [📁 `ICPC/`](./ICPC) | ✅ *Đã đồng bộ (Synced)* | **11 bài** |
 | [📁 `HNCode/`](./HNCode) | ✅ *Đã đồng bộ (Synced)* | **9 bài** |
 | [📁 `HNOJ/`](./HNOJ) | ✅ *Đã đồng bộ (Synced)* | **1 bài** |
