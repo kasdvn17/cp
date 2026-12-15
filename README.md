@@ -4,17 +4,17 @@ Personal archive of code solutions and competitive programming problem sets auto
 
 ## 📊 Overview
 
-- **Total Solutions:** 319
-- **Languages:** C++ (319), Python (0)
-- **Categories / Groups (12):** Tuyển QG 2026 (143), Codeforces (68), CodeDream (30), VJudge (25), ICPC (15), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), HNOJ (1), USACO (1), ClueOJ (1)
-- **Solutions Backed Up In Repository:** 176 / 319 (143 excluded)
-- **Last Synced:** 12/15/2026 12:06:52 PM
+- **Total Solutions:** 320
+- **Languages:** C++ (320), Python (0)
+- **Categories / Groups (12):** Tuyển QG 2026 (144), Codeforces (68), CodeDream (30), VJudge (25), ICPC (15), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), HNOJ (1), USACO (1), ClueOJ (1)
+- **Solutions Backed Up In Repository:** 176 / 320 (144 excluded)
+- **Last Synced:** 12/15/2026 5:25:02 PM
 
 ## 📁 Category Folders
 
 | Category / Folder | Trạng thái (Status) | Số lượng bài (Problems) |
 | :--- | :--- | :--- |
-| [📁 `Tuyển QG 2026/`](./Tuy%E1%BB%83n%20QG%202026) | 🔒 *Thư mục bị ẩn (Hidden)* | Đang có **143 bài** (không đồng bộ mã nguồn) |
+| [📁 `Tuyển QG 2026/`](./Tuy%E1%BB%83n%20QG%202026) | 🔒 *Thư mục bị ẩn (Hidden)* | Đang có **144 bài** (không đồng bộ mã nguồn) |
 | [📁 `ICPC/`](./ICPC) | ✅ *Đã đồng bộ (Synced)* | **15 bài** |
 | [📁 `Codeforces/`](./Codeforces) | ✅ *Đã đồng bộ (Synced)* | **68 bài** |
 | [📁 `CodeDream/`](./CodeDream) | ✅ *Đã đồng bộ (Synced)* | **30 bài** |
