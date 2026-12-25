@@ -7,14 +7,13 @@ Personal archive of code solutions and competitive programming problem sets auto
 - **Total Solutions:** 375
 - **Languages:** C++ (375), Python (0)
 - **Categories / Groups (14):** Tuyển QG 2026 (179), Codeforces (69), VJudge (29), CodeDream (29), ICPC (15), VNOJ (13), MarisaOJ (11), HNCode (9), AtCoder Edu DP (8), CSES (7), Uncategorized (3), HNOJ (1), USACO (1), ClueOJ (1)
-- **Solutions Backed Up In Repository:** 196 / 375 (179 excluded)
-- **Last Synced:** 12/25/2026 4:51:20 PM
+- **Last Synced:** 12/25/2026 4:51:27 PM
 
 ## 📁 Category Folders
 
 | Category / Folder | Trạng thái (Status) | Số lượng bài (Problems) |
 | :--- | :--- | :--- |
-| [📁 `Tuyển QG 2026/`](./Tuy%E1%BB%83n%20QG%202026) | 🔒 *Thư mục bị ẩn (Hidden)* | Đang có **179 bài** (không đồng bộ mã nguồn) |
+| [📁 `Tuyển QG 2026/`](./Tuy%E1%BB%83n%20QG%202026) | ✅ *Đã đồng bộ (Synced)* | **179 bài** |
 | [📁 `VJudge/`](./VJudge) | ✅ *Đã đồng bộ (Synced)* | **29 bài** |
 | [📁 `Codeforces/`](./Codeforces) | ✅ *Đã đồng bộ (Synced)* | **69 bài** |
 | [📁 `VNOJ/`](./VNOJ) | ✅ *Đã đồng bộ (Synced)* | **13 bài** |
