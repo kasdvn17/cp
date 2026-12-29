@@ -77,13 +77,15 @@ void solve() {
         }
     // xu ly dinh nang
     for(auto hev_val : heavy) {
-        memset(dpheavy, 0, sizeof(dpheavy));
         if(a[1][1] != hev_val)
             dpheavy[1][1] = 1;
+        else
+            dpheavy[1][1] = 0;
         for(int i = 1; i <= n; i++)
             for(int j = 1; j <= m; j++) {
                 if(i == 1 && j == 1)
                     continue;
+                dpheavy[i][j] = 0;
                 if(a[i][j] == hev_val)
                     continue;
                 dpheavy[i][j] = (dpheavy[i - 1][j] + dpheavy[i][j - 1]) % MOD;
